@@ -1,3 +1,5 @@
+
+```python
 a = 87
 b = 'A'
 c = 10.5
@@ -7,3 +9,5 @@ print("Integer:", a)
 print("Character:", b)
 print("Float:", c)
 print("String:", d)
+```
+
